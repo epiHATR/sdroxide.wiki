@@ -1,6 +1,7 @@
 **Start here**
 
 - [[Getting Started]]
+- [[Installation]]
 
 **User Manual**
 

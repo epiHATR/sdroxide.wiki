@@ -14,7 +14,8 @@ or connects to a remote sdroxide server.
 
 ## Table of contents
 
-- [[Getting Started]] — prerequisites and install (Linux, Windows, macOS)
+- [[Getting Started]] — where to begin and prerequisites
+- [[Installation]] — Linux, Windows, macOS packages
 - [[1. Feature overview]]
 - [[2. Basic operation]]
 - [[3. Digital modes]]
@@ -35,4 +36,5 @@ or connects to a remote sdroxide server.
 ---
 
 _Source of truth for numbered chapters: [`docs/USER_MANUAL.md`](https://github.com/epiHATR/sdroxide/blob/main/docs/USER_MANUAL.md)._  
-_Getting Started: [`docs/GETTING_STARTED.md`](https://github.com/epiHATR/sdroxide/blob/main/docs/GETTING_STARTED.md)._
+_Getting Started: [`docs/GETTING_STARTED.md`](https://github.com/epiHATR/sdroxide/blob/main/docs/GETTING_STARTED.md)._  
+_Installation: [`docs/INSTALLATION.md`](https://github.com/epiHATR/sdroxide/blob/main/docs/INSTALLATION.md)._
