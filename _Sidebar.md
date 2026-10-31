@@ -1,3 +1,7 @@
+**Start here**
+
+- [[Getting Started]]
+
 **User Manual**
 
 - [[1. Feature overview]]
